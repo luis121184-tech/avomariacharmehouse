@@ -1,0 +1,28 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Wi-Fi Omada</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+
+    <div class="login-container">
+        <img src="[URL_DO_SEU_LOGO]" alt="Logo da Empresa" class="logo">
+        <h2>Acesso à Rede Wi-Fi</h2>
+        
+        <form id="loginForm" method="POST" action="[URL_DO_SEU_SERVIDOR/AUTENTICAR]">
+            <input type="text" id="username" name="username" placeholder="Nome de Utilizador/Voucher" required>
+            <input type="password" id="password" name="password" placeholder="Palavra-passe (se necessário)">
+            
+            <input type="hidden" id="clientMac" name="clientMac" value="">
+            <input type="hidden" id="apMac" name="apMac" value="">
+            <input type="hidden" id="controllerUrl" name="controllerUrl" value="">
+            <button type="submit">Entrar</button>
+        </form>
+
+        <p class="footer-text">Ao aceder, concorda com os <a href="[URL_TERMOS]">Termos e Condições</a>.</p>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
